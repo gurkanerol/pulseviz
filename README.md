@@ -85,3 +85,22 @@ These features of the original run on its servers / behind accounts, so PulseViz
 Served locally and exercised in headless Chromium (Playwright): page loads with no console errors;
 demo song generates + analyses; template applies clips; playback advances the playhead; export
 produces a downloadable video blob. See the final report from the session that built this.
+
+## Screenshots
+
+Desktop editor with a visualizer over cover art:
+
+![Desktop editor](screenshots/editor-visualizer.png)
+
+Templates panel:
+
+![Templates](screenshots/templates.png)
+
+## Desktop app (Windows)
+
+A native desktop build (Tauri) of PulseViz is available on the
+[Releases page](https://github.com/gurkanerol/pulseviz/releases):
+download **PulseViz-v0.1.0-win64.zip**, unzip, and run `pulseviz.exe` —
+single-file portable build, no installation needed. It adds multi-track
+audio mixing, local Whisper captions, frame-accurate MP4 export via the
+bundled ffmpeg, and the full effects/reaction system.
