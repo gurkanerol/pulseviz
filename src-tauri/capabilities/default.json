@@ -1,0 +1,15 @@
+{
+  "$schema": "../gen/schemas/desktop-schema.json",
+  "identifier": "default",
+  "description": "PulseViz ana pencere yetenekleri",
+  "windows": ["main"],
+  "permissions": [
+    "core:default",
+    "core:event:allow-listen",
+    "core:event:allow-emit",
+    "dialog:allow-open",
+    "dialog:allow-save",
+    "core:window:allow-set-min-size",
+    "core:window:allow-set-size"
+  ]
+}
